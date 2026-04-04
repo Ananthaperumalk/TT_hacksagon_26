@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Smart Agri Monitoring System",
+  "description": "A comprehensive dashboard for monitoring agricultural metrics like soil moisture, temperature, and crop health.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
